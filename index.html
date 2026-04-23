@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecova</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar__logo">
+      <span class="logo-icon">🌿</span>
+      <span class="logo-text">ecova</span>
+    </div>
+    <nav class="navbar__menu">
+      <ul>
+        <li><a href="#">HOME <i class="fa fa-caret-down"></i></a></li>
+        <li class="divider">|</li>
+        <li><a href="#">ABOUT</a></li>
+        <li class="divider">|</li>
+        <li><a href="#">EVENTS <i class="fa fa-caret-down"></i></a></li>
+        <li class="divider">|</li>
+        <li><a href="#">CAUSES <i class="fa fa-caret-down"></i></a></li>
+        <li class="divider">|</li>
+        <li><a href="#">BLOGS <i class="fa fa-caret-down"></i></a></li>
+        <li class="divider">|</li>
+        <li><a href="#">PAGES <i class="fa fa-caret-down"></i></a></li>
+        <li class="divider">|</li>
+        <li><a href="#">CONTACT <i class="fa fa-caret-down"></i></a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <button class="btn-donate">MAKE A DONATION</button>
+      <i class="fa fa-search navbar__icon"></i>
+      <i class="fa fa-shopping-cart navbar__icon"></i>
+      <span class="navbar__auth">Login | Signup</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__content">
+      <p class="hero__subtitle">Please <strong>Stop Hunting &</strong></p>
+      <h1 class="hero__title">SAVE WILDLIFE</h1>
+      <p class="hero__desc">of <strong>endangered animals</strong> in the world</p>
+      <div class="hero__buttons">
+        <a href="#" class="btn btn--green">FIND OUT MORE</a>
+        <a href="#" class="btn btn--outline">JOIN US NOW</a>
+      </div>
+    </div>
+    <button class="slider-arrow slider-arrow--left"><i class="fa fa-angle-left"></i></button>
+    <button class="slider-arrow slider-arrow--right"><i class="fa fa-angle-right"></i></button>
+  </section>
+
+  <section class="features">
+    <div class="features__grid">
+      <div class="feature-card">
+        <span class="feature-card__icon"><i class="fa fa-recycle"></i></span>
+        <h3>Recycling</h3>
+        <p>Waste Management</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon"><i class="fa fa-wind"></i></span>
+        <h3>Wind Energy</h3>
+        <p>Polar, Prevailing, Tropical</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon"><i class="fa fa-tint"></i></span>
+        <h3>Pure Water</h3>
+        <p>Save Water Resources</p>
+      </div>
+      <div class="feature-card feature-card--active">
+        <span class="feature-card__icon"><i class="fa fa-solar-panel"></i></span>
+        <h3>Solar Panels</h3>
+        <p>Save Natural Energy</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon"><i class="fa fa-leaf"></i></span>
+        <h3>Forest Planting</h3>
+        <p>Make Plants Alive for Life</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="donation-section">
+    <div class="donation-section__overlay"></div>
+    <div class="donation-section__inner">
+      <div class="donation-cause">
+        <p class="donation-cause__label">Urgent Cause</p>
+        <h2 class="donation-cause__title">Stop Global Warming</h2>
+        <p class="donation-cause__desc">
+          We need your support and help to Stop Global Warming. Few
+          generations ago it to seemed like the world's resources were
+          infinite, and the people needed only.
+        </p>
+        <div class="progress-bar">
+          <div class="progress-bar__fill" style="width: 73%"></div>
+        </div>
+        <div class="donation-cause__stats">
+          <div class="stat">
+            <span class="stat__value">73%</span>
+            <span class="stat__label">Funded</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">$948.00</span>
+            <span class="stat__label">Raised</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">$1750.00</span>
+            <span class="stat__label">Required</span>
+          </div>
+        </div>
+      </div>
+      <div class="donation-form">
+        <p class="donation-form__label">Donation Amount</p>
+        <div class="donation-form__amounts">
+          <button class="amount-btn">$5</button>
+          <button class="amount-btn">$20</button>
+          <button class="amount-btn">$50</button>
+          <button class="amount-btn">$100</button>
+          <button class="amount-btn">$250</button>
+          <button class="amount-btn">$500</button>
+          <button class="amount-btn">$1000</button>
+          <button class="amount-btn amount-btn--other">$ Other</button>
+        </div>
+        <button class="btn-continue">CONTINUE TO DONATE</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+    <div class="projects__header">
+      <div class="projects__title-block">
+        <p class="projects__label">We are working these</p>
+        <h2 class="projects__title">Current Projects</h2>
+      </div>
+      <div class="projects__filters">
+        <button class="filter-btn filter-btn--active">Wildlife</button>
+        <button class="filter-btn">Water Resources</button>
+        <button class="filter-btn">Solar Energy</button>
+        <button class="filter-btn">Recycling</button>
+      </div>
+    </div>
+    <div class="projects__grid">
+      <div class="project-card">
+        <img src="imagenes/camino.jpg" alt="Forest & Tree Planting" />
+        <div class="project-card__overlay"><h3>Forest &amp; Tree<br>Planting</h3></div>
+      </div>
+      <div class="project-card">
+        <img src="imagenes/osos.jpg" alt="Recycling & Waste Management" />
+        <div class="project-card__overlay"><h3>Recycling &amp; Waste<br>Management</h3></div>
+      </div>
+      <div class="project-card">
+        <img src="imagenes/panel.jpg" alt="Solar & Wind Energy" />
+        <div class="project-card__overlay"><h3>Solar &amp; Wind<br>Energy</h3></div>
+      </div>
+      <div class="project-card">
+        <img src="imagenes/basura.jpg" alt="Saving Wildlife & their Cubs" />
+        <div class="project-card__overlay"><h3>Saving Wildlife &amp;<br>their Cubs</h3></div>
+      </div>
+    </div>
+    <div class="projects__pagination">
+      <button class="page-btn"><i class="fa fa-angle-left"></i></button>
+      <button class="page-btn"><i class="fa fa-angle-right"></i></button>
+    </div>
+  </section>
+
+</body>
+</html>
